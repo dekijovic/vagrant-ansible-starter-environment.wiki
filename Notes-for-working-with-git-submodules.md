@@ -27,6 +27,6 @@ As I’ve seen noted elsewhere, do not put a trailing slash as the command will 
 
 `    git submodule add --name website -url@website- path/to/website    `
 
-## UPDATE ALL SUBMODULES:
+### UPDATE ALL SUBMODULES:
 
 `    git submodule update --recursive    `
