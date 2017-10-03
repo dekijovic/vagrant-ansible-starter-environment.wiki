@@ -19,7 +19,7 @@ I get an error: “fatal: pathspec ‘lib/billboard/’ did not match any files�
 
 ## ADD submodule:
 
-git submodule add -url-
+`    git submodule add -url-    `
 
 ### To affect name and path of the submodule:
 
