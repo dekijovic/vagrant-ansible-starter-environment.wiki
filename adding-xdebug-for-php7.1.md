@@ -14,4 +14,4 @@ Run:`    make    `
 Run:`    cp modules/xdebug.so /usr/lib/php/20151012    `
 
 Edit /etc/php/7.0/cli/php.ini and fpm and add the line
-    zend_extension = /usr/lib/php/20151012/xdebug.so    
+`    zend_extension = /usr/lib/php/20151012/xdebug.so    `
