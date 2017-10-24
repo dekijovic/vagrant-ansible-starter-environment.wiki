@@ -4,13 +4,13 @@ Download newest version of xdebug -in this case xdebug 2.5.5
 
 Unpack the downloaded file with:    tar -xvzf xdebug-2.5.5.tgz    
 Run:
-    cd xdebug-2.5.5    
+`    cd xdebug-2.5.5    `
 Run:
     phpize     (if not having, need to install php7.1-dev)
 Run:
-    ./configure    
+`    ./configure    `
 Run:
-    make    
+`    make    `
 Run:
     cp modules/xdebug.so /usr/lib/php/20151012    
 
